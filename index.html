@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BlockDeploy | Blockchain Operating System</title>
+    <meta name="description" content="The unified infrastructure layer to deploy, secure, and manage digital assets." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@700&display=swap" rel="stylesheet" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'sans-serif'],
+              'mono': ['JetBrains Mono', 'monospace'],
+              'orbitron': ['Orbitron', 'sans-serif'],
+            },
+            colors: {
+              'brand-bg': 'var(--brand-bg)',
+              'brand-primary': 'var(--brand-primary)',
+              'brand-secondary': 'var(--brand-secondary)',
+              'brand-surface': 'var(--brand-surface)',
+              'brand-surface-2': 'var(--brand-surface-2)',
+              'brand-text': 'var(--brand-text)',
+              'brand-text-muted': 'var(--brand-text-muted)',
+            },
+            boxShadow: {
+              'glow-primary': '0 0 15px var(--brand-primary-glow)',
+              'glow-secondary': '0 0 15px rgba(0, 240, 255, 0.3)',
+              'enterprise': '0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.4)',
+            },
+            animation: {
+              'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'spin-slow': 'spin 3s linear infinite',
+              'status-glow': 'status-glow 2s ease-in-out infinite',
+            },
+            keyframes: {
+              'status-glow': {
+                '0%, 100%': { opacity: '0.8', transform: 'scale(1)' },
+                '50%': { opacity: '1', transform: 'scale(1.05)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+        :root {
+            /* Default Sentinel Dark */
+            --brand-bg: #020617;
+            --brand-primary: #ED4747;
+            --brand-primary-glow: rgba(237, 71, 71, 0.3);
+            --brand-secondary: #00F0FF;
+            --brand-surface: #0F172A;
+            --brand-surface-2: #1E293B;
+            --brand-text: #F8FAFC;
+            --brand-text-muted: #94A3B8;
+        }
+
+        body { 
+            background-color: var(--brand-bg); 
+            color: var(--brand-text); 
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: var(--brand-surface); }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: var(--brand-surface-2); border-radius: 10px; }
+        .enterprise-gradient { background: linear-gradient(135deg, var(--brand-surface) 0%, var(--brand-bg) 100%); }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.1.1",
+    "react-dom/client": "https://esm.sh/react-dom@^19.1.1/client",
+    "lucide-react": "https://esm.sh/lucide-react@0.475.0",
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "next/": "https://esm.sh/next@^15.4.5/",
+    "recharts": "https://esm.sh/recharts@^2.12.7",
+    "clsx": "https://esm.sh/clsx@^2.1.1",
+    "@google/genai": "https://esm.sh/@google/genai@^1.12.0",
+    "jose": "https://esm.sh/jose@^6.1.3"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
